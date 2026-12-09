@@ -1,25 +1,25 @@
 {
-  "ultimaActualizacion": "2026-11-10T20:42:25.616Z",
+  "ultimaActualizacion": "2026-12-09T00:28:56.010Z",
   "precios": {
     "super": {
       "label": "Gasolina Super",
-      "precio": 805,
-      "variacion": -1
+      "precio": 777,
+      "variacion": -28
     },
     "regular": {
       "label": "Gasolina Regular",
-      "precio": 807,
-      "variacion": -1
+      "precio": 704,
+      "variacion": -103
     },
     "diesel": {
       "label": "Diésel",
-      "precio": 807,
-      "variacion": -1
+      "precio": 798,
+      "variacion": -9
     },
     "gaslp": {
       "label": "Gas LP",
-      "precio": 289,
-      "variacion": 0
+      "precio": 327,
+      "variacion": 38
     }
   },
   "historico": [
@@ -330,6 +330,13 @@
       "regular": 807,
       "diesel": 807,
       "gaslp": 289
+    },
+    {
+      "fecha": "2026-12-08",
+      "super": 777,
+      "regular": 704,
+      "diesel": 798,
+      "gaslp": 327
     }
   ]
 }
