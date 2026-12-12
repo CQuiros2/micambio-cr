@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-11T06:17:20.639Z",
-  "ventanillaActualizada": "2026-12-11T06:17:20.082Z",
-  "oficialActualizado": "2026-12-11T06:17:20.639Z",
+  "ultimaActualizacion": "2026-12-12T06:15:47.390Z",
+  "ventanillaActualizada": "2026-12-12T06:15:46.754Z",
+  "oficialActualizado": "2026-12-12T06:15:47.390Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -17,15 +17,15 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "10/12/2026 10:04 a.m."
+      "ultimaActualizacion": "11/12/2026 08:44 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco Popular y de Desarrollo Comunal",
-      "compra": 437,
-      "venta": 451,
+      "compra": 435,
+      "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "07/12/2026 01:10 p.m."
+      "ultimaActualizacion": "11/12/2026 02:04 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -33,7 +33,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "10/12/2026 08:22 a.m."
+      "ultimaActualizacion": "11/12/2026 08:24 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -46,10 +46,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Cathay de Costa Rica S.A.",
-      "compra": 436.9,
-      "venta": 449.4,
+      "compra": 438,
+      "venta": 450.5,
       "diferencial": 12.5,
-      "ultimaActualizacion": "09/12/2026 04:19 p.m."
+      "ultimaActualizacion": "11/12/2026 03:06 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -73,7 +73,7 @@
       "compra": 435,
       "venta": 450,
       "diferencial": 15,
-      "ultimaActualizacion": "10/12/2026 11:23 p.m."
+      "ultimaActualizacion": "11/12/2026 11:19 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -89,7 +89,7 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "10/12/2026 08:50 a.m."
+      "ultimaActualizacion": "11/12/2026 08:53 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -102,10 +102,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "DAVIBANK de Costa Rica S.A.",
-      "compra": 433,
-      "venta": 451,
+      "compra": 432,
+      "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "10/12/2026 10:01 a.m."
+      "ultimaActualizacion": "11/12/2026 11:45 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -113,7 +113,7 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "10/12/2026 08:44 p.m."
+      "ultimaActualizacion": "11/12/2026 08:39 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -126,10 +126,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera MultiMoney S.A.",
-      "compra": 439,
-      "venta": 447,
-      "diferencial": 8,
-      "ultimaActualizacion": "07/12/2026 05:31 p.m."
+      "compra": 438,
+      "venta": 448,
+      "diferencial": 10,
+      "ultimaActualizacion": "11/12/2026 05:34 p.m."
     },
     {
       "tipoEntidad": "Mutuales de Vivienda",
@@ -150,18 +150,18 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coope-ANDE N°1 R.L.",
-      "compra": 437.1,
-      "venta": 451.6,
+      "compra": 437.3,
+      "venta": 451.8,
       "diferencial": 14.5,
-      "ultimaActualizacion": "10/12/2026 03:13 p.m."
+      "ultimaActualizacion": "11/12/2026 09:34 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopecaja R.L.",
-      "compra": 437,
-      "venta": 451,
+      "compra": 435,
+      "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "07/12/2026 04:24 p.m."
+      "ultimaActualizacion": "11/12/2026 03:36 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -177,7 +177,7 @@
       "compra": 435,
       "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "10/12/2026 12:28 a.m."
+      "ultimaActualizacion": "11/12/2026 12:29 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -185,7 +185,7 @@
       "compra": 436,
       "venta": 452,
       "diferencial": 16,
-      "ultimaActualizacion": "07/12/2026 12:50 p.m."
+      "ultimaActualizacion": "11/12/2026 02:27 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -198,10 +198,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 440,
+      "compra": 437,
       "venta": 450,
-      "diferencial": 10,
-      "ultimaActualizacion": "10/12/2026 03:56 p.m."
+      "diferencial": 13,
+      "ultimaActualizacion": "11/12/2026 04:34 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.49,
-      "venta": 446.32,
-      "diferencial": 6.83,
-      "ultimaActualizacion": "10/12/2026 06:35 p.m."
+      "compra": 439.07,
+      "venta": 445.67,
+      "diferencial": 6.6,
+      "ultimaActualizacion": "11/12/2026 04:02 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -238,10 +238,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 356.34,
-      "venta": 534.52,
-      "diferencial": 178.18,
-      "ultimaActualizacion": "10/12/2026 09:07 p.m."
+      "compra": 356.54,
+      "venta": 534.8,
+      "diferencial": 178.26,
+      "ultimaActualizacion": "11/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -249,7 +249,7 @@
       "compra": 440,
       "venta": 457,
       "diferencial": 17,
-      "ultimaActualizacion": "10/12/2026 08:11 a.m."
+      "ultimaActualizacion": "11/12/2026 12:36 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -265,7 +265,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "10/12/2026 12:45 p.m."
+      "ultimaActualizacion": "11/12/2026 08:03 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -278,10 +278,10 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "PB Inversiones SAMA",
-      "compra": 438,
-      "venta": 452,
+      "compra": 436,
+      "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "10/12/2026 08:16 a.m."
+      "ultimaActualizacion": "11/12/2026 08:13 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -297,16 +297,16 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "10/12/2026 09:08 a.m."
+      "ultimaActualizacion": "11/12/2026 09:15 a.m."
     }
   ],
   "mejorCompra": {
-    "nombre": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
+    "nombre": "Airpak Casa de Cambio",
     "valor": 440
   },
   "mejorVenta": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 446.32
+    "valor": 445.67
   },
   "historico": [
     {
@@ -1593,6 +1593,11 @@
       "fecha": "2026-12-11",
       "compra": 440.29,
       "venta": 445.43
+    },
+    {
+      "fecha": "2026-12-12",
+      "compra": 439.93,
+      "venta": 445.67
     }
   ]
 }
