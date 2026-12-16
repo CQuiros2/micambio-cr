@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-15T10:26:03.803Z",
-  "ventanillaActualizada": "2026-12-15T10:26:02.886Z",
-  "oficialActualizado": "2026-12-15T10:26:03.804Z",
+  "ultimaActualizacion": "2026-12-16T06:13:18.309Z",
+  "ventanillaActualizada": "2026-12-16T06:13:17.592Z",
+  "oficialActualizado": "2026-12-16T06:13:18.309Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -17,7 +17,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 08:47 a.m."
+      "ultimaActualizacion": "15/12/2026 08:51 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -33,7 +33,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 08:15 a.m."
+      "ultimaActualizacion": "15/12/2026 08:08 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -46,10 +46,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Cathay de Costa Rica S.A.",
-      "compra": 438,
-      "venta": 450.5,
+      "compra": 436.75,
+      "venta": 449.25,
       "diferencial": 12.5,
-      "ultimaActualizacion": "11/12/2026 03:06 p.m."
+      "ultimaActualizacion": "15/12/2026 01:08 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -73,7 +73,7 @@
       "compra": 435,
       "venta": 450,
       "diferencial": 15,
-      "ultimaActualizacion": "14/12/2026 11:23 p.m."
+      "ultimaActualizacion": "15/12/2026 11:31 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -89,7 +89,7 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "14/12/2026 08:48 a.m."
+      "ultimaActualizacion": "15/12/2026 08:59 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -105,7 +105,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "14/12/2026 11:49 a.m."
+      "ultimaActualizacion": "15/12/2026 09:40 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -113,7 +113,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "14/12/2026 11:19 p.m."
+      "ultimaActualizacion": "15/12/2026 08:39 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -169,7 +169,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 06:29 p.m."
+      "ultimaActualizacion": "15/12/2026 06:30 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -191,9 +191,9 @@
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa CREDECOOP R.L.",
       "compra": 433,
-      "venta": 451,
-      "diferencial": 18,
-      "ultimaActualizacion": "04/12/2026 07:42 a.m."
+      "venta": 457,
+      "diferencial": 24,
+      "ultimaActualizacion": "15/12/2026 12:39 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 440.03,
-      "venta": 447.28,
-      "diferencial": 7.25,
-      "ultimaActualizacion": "14/12/2026 05:55 p.m."
+      "compra": 439.21,
+      "venta": 447.33,
+      "diferencial": 8.12,
+      "ultimaActualizacion": "15/12/2026 06:48 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -265,7 +265,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 08:12 a.m."
+      "ultimaActualizacion": "15/12/2026 08:04 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -281,7 +281,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 07:49 a.m."
+      "ultimaActualizacion": "15/12/2026 08:06 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -297,12 +297,12 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "14/12/2026 08:31 a.m."
+      "ultimaActualizacion": "15/12/2026 09:16 a.m."
     }
   ],
   "mejorCompra": {
-    "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 440.03
+    "nombre": "Airpak Casa de Cambio",
+    "valor": 440
   },
   "mejorVenta": {
     "nombre": "Financiera MultiMoney S.A.",
@@ -1613,6 +1613,11 @@
       "fecha": "2026-12-15",
       "compra": 438.78,
       "venta": 445.11
+    },
+    {
+      "fecha": "2026-12-16",
+      "compra": 439.72,
+      "venta": 444.84
     }
   ]
 }
