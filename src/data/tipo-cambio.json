@@ -1,6 +1,6 @@
 {
-  "ultimaActualizacion": "2026-12-17T01:52:31.852Z",
-  "ventanillaActualizada": "2026-12-17T01:52:31.249Z",
+  "ultimaActualizacion": "2026-12-17T18:08:44.166Z",
+  "ventanillaActualizada": "2026-12-17T18:08:44.166Z",
   "oficialActualizado": "2026-12-17T01:52:31.852Z",
   "entidades": [
     {
@@ -17,7 +17,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 08:40 a.m."
+      "ultimaActualizacion": "17/12/2026 08:59 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -33,7 +33,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 01:01 p.m."
+      "ultimaActualizacion": "17/12/2026 08:12 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -73,7 +73,7 @@
       "compra": 435,
       "venta": 450,
       "diferencial": 15,
-      "ultimaActualizacion": "15/12/2026 11:31 p.m."
+      "ultimaActualizacion": "16/12/2026 11:31 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -86,10 +86,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Lafise S.A.",
-      "compra": 433,
-      "venta": 451,
+      "compra": 432,
+      "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 09:07 a.m."
+      "ultimaActualizacion": "17/12/2026 08:50 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -105,7 +105,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 10:51 a.m."
+      "ultimaActualizacion": "17/12/2026 10:52 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -113,7 +113,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "15/12/2026 08:39 p.m."
+      "ultimaActualizacion": "16/12/2026 09:34 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -177,7 +177,7 @@
       "compra": 435,
       "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 12:29 a.m."
+      "ultimaActualizacion": "17/12/2026 12:29 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.3,
-      "venta": 447.11,
-      "diferencial": 7.81,
-      "ultimaActualizacion": "16/12/2026 04:31 p.m."
+      "compra": 439.17,
+      "venta": 447.06,
+      "diferencial": 7.89,
+      "ultimaActualizacion": "17/12/2026 10:24 a.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -238,10 +238,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 355.87,
-      "venta": 533.81,
-      "diferencial": 177.94,
-      "ultimaActualizacion": "16/12/2026 12:07 p.m."
+      "compra": 356.22,
+      "venta": 534.32,
+      "diferencial": 178.1,
+      "ultimaActualizacion": "16/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -249,7 +249,7 @@
       "compra": 438,
       "venta": 455,
       "diferencial": 17,
-      "ultimaActualizacion": "16/12/2026 02:48 p.m."
+      "ultimaActualizacion": "17/12/2026 07:03 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -265,7 +265,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 02:54 p.m."
+      "ultimaActualizacion": "17/12/2026 08:03 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -281,7 +281,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 10:10 a.m."
+      "ultimaActualizacion": "17/12/2026 07:50 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -297,12 +297,12 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 09:28 a.m."
+      "ultimaActualizacion": "17/12/2026 10:01 a.m."
     }
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 439.3
+    "valor": 439.17
   },
   "mejorVenta": {
     "nombre": "Financiera MultiMoney S.A.",
