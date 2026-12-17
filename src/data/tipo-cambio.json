@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-16T21:28:01.310Z",
-  "ventanillaActualizada": "2026-12-16T21:28:01.310Z",
-  "oficialActualizado": "2026-12-16T06:13:18.309Z",
+  "ultimaActualizacion": "2026-12-17T01:52:31.852Z",
+  "ventanillaActualizada": "2026-12-17T01:52:31.249Z",
+  "oficialActualizado": "2026-12-17T01:52:31.852Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -94,10 +94,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Promérica S.A.",
-      "compra": 432,
-      "venta": 450,
+      "compra": 431,
+      "venta": 449,
       "diferencial": 18,
-      "ultimaActualizacion": "10/12/2026 01:09 p.m."
+      "ultimaActualizacion": "16/12/2026 04:32 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -150,10 +150,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coope-ANDE N°1 R.L.",
-      "compra": 437,
-      "venta": 451.5,
+      "compra": 436.1,
+      "venta": 450.6,
       "diferencial": 14.5,
-      "ultimaActualizacion": "14/12/2026 09:34 a.m."
+      "ultimaActualizacion": "16/12/2026 03:38 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -166,10 +166,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopemep R.L.",
-      "compra": 436,
-      "venta": 450,
+      "compra": 435,
+      "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "15/12/2026 06:30 p.m."
+      "ultimaActualizacion": "16/12/2026 05:33 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.42,
-      "venta": 446.93,
-      "diferencial": 7.51,
-      "ultimaActualizacion": "16/12/2026 01:21 p.m."
+      "compra": 439.3,
+      "venta": 447.11,
+      "diferencial": 7.81,
+      "ultimaActualizacion": "16/12/2026 04:31 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -302,11 +302,11 @@
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 439.42
+    "valor": 439.3
   },
   "mejorVenta": {
-    "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 446.93
+    "nombre": "Financiera MultiMoney S.A.",
+    "valor": 447
   },
   "historico": [
     {
@@ -1618,6 +1618,11 @@
       "fecha": "2026-12-16",
       "compra": 439.72,
       "venta": 444.84
+    },
+    {
+      "fecha": "2026-12-17",
+      "compra": 439.85,
+      "venta": 445.27
     }
   ]
 }
