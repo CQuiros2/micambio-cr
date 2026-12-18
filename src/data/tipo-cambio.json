@@ -1,6 +1,6 @@
 {
-  "ultimaActualizacion": "2026-12-18T01:16:44.437Z",
-  "ventanillaActualizada": "2026-12-18T01:16:43.663Z",
+  "ultimaActualizacion": "2026-12-18T17:56:43.311Z",
+  "ventanillaActualizada": "2026-12-18T17:56:43.311Z",
   "oficialActualizado": "2026-12-18T01:16:44.437Z",
   "entidades": [
     {
@@ -17,7 +17,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "17/12/2026 08:59 a.m."
+      "ultimaActualizacion": "18/12/2026 08:59 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -30,10 +30,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco BAC San José S.A.",
-      "compra": 435,
-      "venta": 449,
+      "compra": 436,
+      "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "17/12/2026 08:12 a.m."
+      "ultimaActualizacion": "18/12/2026 08:02 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -73,7 +73,7 @@
       "compra": 435,
       "venta": 450,
       "diferencial": 15,
-      "ultimaActualizacion": "16/12/2026 11:31 p.m."
+      "ultimaActualizacion": "17/12/2026 11:42 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -89,7 +89,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "17/12/2026 08:50 a.m."
+      "ultimaActualizacion": "18/12/2026 09:54 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -105,7 +105,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "17/12/2026 10:52 a.m."
+      "ultimaActualizacion": "18/12/2026 10:20 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -113,7 +113,7 @@
       "compra": 432,
       "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 09:34 p.m."
+      "ultimaActualizacion": "17/12/2026 09:44 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -177,7 +177,7 @@
       "compra": 435,
       "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "17/12/2026 12:29 a.m."
+      "ultimaActualizacion": "18/12/2026 12:28 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -238,10 +238,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 356.22,
-      "venta": 534.32,
-      "diferencial": 178.1,
-      "ultimaActualizacion": "16/12/2026 09:07 p.m."
+      "compra": 355.86,
+      "venta": 533.8,
+      "diferencial": 177.94,
+      "ultimaActualizacion": "17/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -249,7 +249,7 @@
       "compra": 438,
       "venta": 455,
       "diferencial": 17,
-      "ultimaActualizacion": "17/12/2026 07:03 a.m."
+      "ultimaActualizacion": "18/12/2026 12:39 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -265,7 +265,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "17/12/2026 08:03 a.m."
+      "ultimaActualizacion": "18/12/2026 08:07 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -281,7 +281,7 @@
       "compra": 435,
       "venta": 449,
       "diferencial": 14,
-      "ultimaActualizacion": "17/12/2026 07:50 a.m."
+      "ultimaActualizacion": "18/12/2026 08:18 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -297,7 +297,7 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "17/12/2026 10:01 a.m."
+      "ultimaActualizacion": "18/12/2026 09:21 a.m."
     }
   ],
   "mejorCompra": {
