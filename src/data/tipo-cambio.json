@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-17T21:59:19.131Z",
-  "ventanillaActualizada": "2026-12-17T21:59:19.131Z",
-  "oficialActualizado": "2026-12-17T01:52:31.852Z",
+  "ultimaActualizacion": "2026-12-18T01:16:44.437Z",
+  "ventanillaActualizada": "2026-12-18T01:16:43.663Z",
+  "oficialActualizado": "2026-12-18T01:16:44.437Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.36,
-      "venta": 447.17,
-      "diferencial": 7.81,
-      "ultimaActualizacion": "17/12/2026 03:30 p.m."
+      "compra": 439.56,
+      "venta": 447.38,
+      "diferencial": 7.82,
+      "ultimaActualizacion": "17/12/2026 05:51 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -302,7 +302,7 @@
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 439.36
+    "valor": 439.56
   },
   "mejorVenta": {
     "nombre": "Financiera MultiMoney S.A.",
@@ -1623,6 +1623,11 @@
       "fecha": "2026-12-17",
       "compra": 439.85,
       "venta": 445.27
+    },
+    {
+      "fecha": "2026-12-18",
+      "compra": 439.93,
+      "venta": 444.83
     }
   ]
 }
