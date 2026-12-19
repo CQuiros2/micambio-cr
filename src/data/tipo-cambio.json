@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-18T21:30:33.142Z",
-  "ventanillaActualizada": "2026-12-18T21:30:33.142Z",
-  "oficialActualizado": "2026-12-18T01:16:44.437Z",
+  "ultimaActualizacion": "2026-12-19T00:52:07.130Z",
+  "ventanillaActualizada": "2026-12-19T00:52:06.462Z",
+  "oficialActualizado": "2026-12-19T00:52:07.130Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -14,10 +14,10 @@
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco Nacional de Costa Rica",
-      "compra": 435,
-      "venta": 449,
+      "compra": 436,
+      "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "18/12/2026 08:59 a.m."
+      "ultimaActualizacion": "18/12/2026 04:10 p.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -46,10 +46,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Cathay de Costa Rica S.A.",
-      "compra": 438,
-      "venta": 450.5,
+      "compra": 437.25,
+      "venta": 449.75,
       "diferencial": 12.5,
-      "ultimaActualizacion": "18/12/2026 01:05 p.m."
+      "ultimaActualizacion": "18/12/2026 05:09 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -65,7 +65,7 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "07/12/2026 02:12 p.m."
+      "ultimaActualizacion": "18/12/2026 05:00 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -94,10 +94,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Promérica S.A.",
-      "compra": 431,
-      "venta": 449,
+      "compra": 432,
+      "venta": 450,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 04:32 p.m."
+      "ultimaActualizacion": "18/12/2026 05:16 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -126,10 +126,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera MultiMoney S.A.",
-      "compra": 438,
-      "venta": 446,
+      "compra": 439,
+      "venta": 447,
       "diferencial": 8,
-      "ultimaActualizacion": "18/12/2026 12:23 p.m."
+      "ultimaActualizacion": "18/12/2026 05:28 p.m."
     },
     {
       "tipoEntidad": "Mutuales de Vivienda",
@@ -166,10 +166,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopemep R.L.",
-      "compra": 435,
-      "venta": 449,
+      "compra": 436,
+      "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "16/12/2026 05:33 p.m."
+      "ultimaActualizacion": "18/12/2026 05:45 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -270,10 +270,10 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "Mercado Valores de Costa Rica Puesto de Bolsa",
-      "compra": 433,
-      "venta": 451,
+      "compra": 434,
+      "venta": 452,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 09:11 a.m."
+      "ultimaActualizacion": "18/12/2026 04:20 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -306,7 +306,7 @@
   },
   "mejorVenta": {
     "nombre": "Financiera MultiMoney S.A.",
-    "valor": 446
+    "valor": 447
   },
   "historico": [
     {
@@ -1628,6 +1628,11 @@
       "fecha": "2026-12-18",
       "compra": 439.93,
       "venta": 444.83
+    },
+    {
+      "fecha": "2026-12-19",
+      "compra": 440.1,
+      "venta": 445.81
     }
   ]
 }
