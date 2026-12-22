@@ -1,15 +1,15 @@
 {
-  "ultimaActualizacion": "2026-12-22T02:46:34.519Z",
-  "ventanillaActualizada": "2026-12-22T02:46:33.815Z",
+  "ultimaActualizacion": "2026-12-22T19:45:31.975Z",
+  "ventanillaActualizada": "2026-12-22T19:45:31.975Z",
   "oficialActualizado": "2026-12-22T02:46:34.519Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco de Costa Rica",
-      "compra": 437,
-      "venta": 451,
+      "compra": 439,
+      "venta": 453,
       "diferencial": 14,
-      "ultimaActualizacion": "18/12/2026 01:08 p.m."
+      "ultimaActualizacion": "22/12/2026 12:58 p.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -17,7 +17,7 @@
       "compra": 437,
       "venta": 451,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 03:54 p.m."
+      "ultimaActualizacion": "22/12/2026 09:33 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -30,66 +30,66 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco BAC San José S.A.",
-      "compra": 436,
-      "venta": 450,
+      "compra": 439,
+      "venta": 453,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 08:35 a.m."
+      "ultimaActualizacion": "22/12/2026 12:49 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco BCT S.A.",
-      "compra": 434,
-      "venta": 452,
+      "compra": 436,
+      "venta": 454,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 08:41 a.m."
+      "ultimaActualizacion": "22/12/2026 12:37 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Cathay de Costa Rica S.A.",
-      "compra": 437.25,
-      "venta": 449.75,
+      "compra": 440,
+      "venta": 452.5,
       "diferencial": 12.5,
-      "ultimaActualizacion": "18/12/2026 05:09 p.m."
+      "ultimaActualizacion": "22/12/2026 01:05 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco CMB (Costa Rica) S.A.",
-      "compra": 428,
-      "venta": 452,
+      "compra": 427,
+      "venta": 451,
       "diferencial": 24,
-      "ultimaActualizacion": "02/12/2026 09:33 a.m."
+      "ultimaActualizacion": "22/12/2026 10:19 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Davivienda (Costa Rica) S.A",
-      "compra": 433,
-      "venta": 451,
+      "compra": 435,
+      "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "18/12/2026 05:00 p.m."
+      "ultimaActualizacion": "22/12/2026 01:12 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco General (Costa Rica) S.A.",
-      "compra": 435,
-      "venta": 450,
+      "compra": 438,
+      "venta": 453,
       "diferencial": 15,
-      "ultimaActualizacion": "19/12/2026 04:26 p.m."
+      "ultimaActualizacion": "22/12/2026 01:01 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Improsa S.A.",
-      "compra": 433,
-      "venta": 451,
+      "compra": 435,
+      "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 08:38 a.m."
+      "ultimaActualizacion": "22/12/2026 01:08 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Lafise S.A.",
-      "compra": 433,
-      "venta": 451,
+      "compra": 434,
+      "venta": 452,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 08:58 a.m."
+      "ultimaActualizacion": "22/12/2026 08:51 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -105,7 +105,7 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 10:45 a.m."
+      "ultimaActualizacion": "22/12/2026 11:03 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -113,23 +113,23 @@
       "compra": 433,
       "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 03:54 p.m."
+      "ultimaActualizacion": "21/12/2026 10:14 p.m."
     },
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera Comeca S.A.",
-      "compra": 431,
-      "venta": 451,
+      "compra": 434,
+      "venta": 454,
       "diferencial": 20,
-      "ultimaActualizacion": "07/12/2026 09:37 a.m."
+      "ultimaActualizacion": "22/12/2026 11:26 a.m."
     },
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera MultiMoney S.A.",
-      "compra": 439,
-      "venta": 447,
+      "compra": 441,
+      "venta": 449,
       "diferencial": 8,
-      "ultimaActualizacion": "18/12/2026 05:28 p.m."
+      "ultimaActualizacion": "22/12/2026 12:41 p.m."
     },
     {
       "tipoEntidad": "Mutuales de Vivienda",
@@ -142,10 +142,10 @@
     {
       "tipoEntidad": "Mutuales de Vivienda",
       "nombre": "Mutual Cartago de Ahorro y Préstamo",
-      "compra": 437,
-      "venta": 451,
+      "compra": 439,
+      "venta": 453,
       "diferencial": 14,
-      "ultimaActualizacion": "08/12/2026 01:26 p.m."
+      "ultimaActualizacion": "22/12/2026 01:29 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -177,15 +177,15 @@
       "compra": 435,
       "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 12:29 a.m."
+      "ultimaActualizacion": "22/12/2026 12:29 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa Coopealianza R.L.",
-      "compra": 436,
-      "venta": 452,
+      "compra": 438,
+      "venta": 454,
       "diferencial": 16,
-      "ultimaActualizacion": "11/12/2026 02:27 p.m."
+      "ultimaActualizacion": "22/12/2026 12:28 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 440.2,
-      "venta": 447.97,
-      "diferencial": 7.77,
-      "ultimaActualizacion": "21/12/2026 08:29 p.m."
+      "compra": 441.21,
+      "venta": 449.04,
+      "diferencial": 7.83,
+      "ultimaActualizacion": "22/12/2026 01:20 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -238,34 +238,34 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 356.65,
-      "venta": 534.97,
-      "diferencial": 178.32,
-      "ultimaActualizacion": "18/12/2026 09:07 p.m."
+      "compra": 355.9,
+      "venta": 533.84,
+      "diferencial": 177.94,
+      "ultimaActualizacion": "21/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Teledolar S. A.",
-      "compra": 438,
-      "venta": 455,
+      "compra": 439,
+      "venta": 456,
       "diferencial": 17,
-      "ultimaActualizacion": "21/12/2026 12:28 a.m."
+      "ultimaActualizacion": "22/12/2026 12:45 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 434,
-      "venta": 452,
+      "compra": 436,
+      "venta": 454,
       "diferencial": 18,
-      "ultimaActualizacion": "21/12/2026 08:48 a.m."
+      "ultimaActualizacion": "22/12/2026 12:44 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 436,
-      "venta": 450,
+      "compra": 439,
+      "venta": 453,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 08:03 a.m."
+      "ultimaActualizacion": "22/12/2026 12:39 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -278,10 +278,10 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "PB Inversiones SAMA",
-      "compra": 436,
-      "venta": 450,
+      "compra": 437,
+      "venta": 451,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 08:32 a.m."
+      "ultimaActualizacion": "22/12/2026 07:38 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -297,16 +297,16 @@
       "compra": 436,
       "venta": 450,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 08:51 a.m."
+      "ultimaActualizacion": "22/12/2026 09:00 a.m."
     }
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 440.2
+    "valor": 441.21
   },
   "mejorVenta": {
-    "nombre": "Financiera MultiMoney S.A.",
-    "valor": 447
+    "nombre": "Banco Popular y de Desarrollo Comunal",
+    "valor": 449
   },
   "historico": [
     {
