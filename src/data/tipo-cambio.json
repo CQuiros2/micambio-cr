@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-21T21:23:02.296Z",
-  "ventanillaActualizada": "2026-12-21T21:23:01.781Z",
-  "oficialActualizado": "2026-12-21T21:23:02.296Z",
+  "ultimaActualizacion": "2026-12-22T02:46:34.519Z",
+  "ventanillaActualizada": "2026-12-22T02:46:33.815Z",
+  "oficialActualizado": "2026-12-22T02:46:34.519Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -14,10 +14,10 @@
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco Nacional de Costa Rica",
-      "compra": 436,
-      "venta": 450,
+      "compra": 437,
+      "venta": 451,
       "diferencial": 14,
-      "ultimaActualizacion": "21/12/2026 08:56 a.m."
+      "ultimaActualizacion": "21/12/2026 03:54 p.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
@@ -94,10 +94,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Promérica S.A.",
-      "compra": 432,
-      "venta": 450,
+      "compra": 433,
+      "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "18/12/2026 05:16 p.m."
+      "ultimaActualizacion": "21/12/2026 05:18 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -110,10 +110,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera Cafsa S.A.",
-      "compra": 432,
-      "venta": 450,
+      "compra": 433,
+      "venta": 451,
       "diferencial": 18,
-      "ultimaActualizacion": "20/12/2026 10:29 a.m."
+      "ultimaActualizacion": "21/12/2026 03:54 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -166,10 +166,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopemep R.L.",
-      "compra": 436,
-      "venta": 450,
+      "compra": 437,
+      "venta": 451,
       "diferencial": 14,
-      "ultimaActualizacion": "18/12/2026 05:45 p.m."
+      "ultimaActualizacion": "21/12/2026 06:17 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 439.91,
-      "venta": 447.67,
-      "diferencial": 7.76,
-      "ultimaActualizacion": "21/12/2026 02:06 p.m."
+      "compra": 440.2,
+      "venta": 447.97,
+      "diferencial": 7.77,
+      "ultimaActualizacion": "21/12/2026 08:29 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -270,10 +270,10 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "Mercado Valores de Costa Rica Puesto de Bolsa",
-      "compra": 434,
-      "venta": 452,
+      "compra": 435,
+      "venta": 453,
       "diferencial": 18,
-      "ultimaActualizacion": "18/12/2026 04:20 p.m."
+      "ultimaActualizacion": "21/12/2026 04:02 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -302,7 +302,7 @@
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 439.91
+    "valor": 440.2
   },
   "mejorVenta": {
     "nombre": "Financiera MultiMoney S.A.",
@@ -1643,6 +1643,11 @@
       "fecha": "2026-12-21",
       "compra": 440.1,
       "venta": 445.81
+    },
+    {
+      "fecha": "2026-12-22",
+      "compra": 442.04,
+      "venta": 444.87
     }
   ]
 }
