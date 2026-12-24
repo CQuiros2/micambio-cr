@@ -1,6 +1,6 @@
 {
-  "ultimaActualizacion": "2026-12-24T19:19:30.608Z",
-  "ventanillaActualizada": "2026-12-24T19:19:30.608Z",
+  "ultimaActualizacion": "2026-12-24T23:35:42.287Z",
+  "ventanillaActualizada": "2026-12-24T23:35:42.287Z",
   "oficialActualizado": "2026-12-24T03:43:42.649Z",
   "entidades": [
     {
@@ -62,18 +62,18 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco Davivienda (Costa Rica) S.A",
-      "compra": 437,
-      "venta": 455,
+      "compra": 438,
+      "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "23/12/2026 01:21 p.m."
+      "ultimaActualizacion": "24/12/2026 02:23 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco General (Costa Rica) S.A.",
-      "compra": 440,
-      "venta": 455,
+      "compra": 441,
+      "venta": 456,
       "diferencial": 15,
-      "ultimaActualizacion": "23/12/2026 11:22 p.m."
+      "ultimaActualizacion": "24/12/2026 01:23 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -174,10 +174,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa COOCIQUE R.L.",
-      "compra": 438,
-      "venta": 456,
-      "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 12:29 a.m."
+      "compra": 441,
+      "venta": 454,
+      "diferencial": 13,
+      "ultimaActualizacion": "24/12/2026 02:35 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -222,10 +222,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "ARI Casa de Cambio Internacional S.A",
-      "compra": 443.76,
-      "venta": 451.61,
-      "diferencial": 7.85,
-      "ultimaActualizacion": "24/12/2026 12:38 p.m."
+      "compra": 443.78,
+      "venta": 451.67,
+      "diferencial": 7.89,
+      "ultimaActualizacion": "24/12/2026 01:52 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -302,7 +302,7 @@
   ],
   "mejorCompra": {
     "nombre": "ARI Casa de Cambio Internacional S.A",
-    "valor": 443.76
+    "valor": 443.78
   },
   "mejorVenta": {
     "nombre": "Cooperativa CREDECOOP R.L.",
