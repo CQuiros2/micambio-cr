@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-23T23:47:12.915Z",
-  "ventanillaActualizada": "2026-12-23T23:47:12.915Z",
-  "oficialActualizado": "2026-12-23T19:24:14.677Z",
+  "ultimaActualizacion": "2026-12-24T03:43:42.649Z",
+  "ventanillaActualizada": "2026-12-24T03:43:42.097Z",
+  "oficialActualizado": "2026-12-24T03:43:42.649Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -113,7 +113,7 @@
       "compra": 437,
       "venta": 455,
       "diferencial": 18,
-      "ultimaActualizacion": "23/12/2026 01:54 p.m."
+      "ultimaActualizacion": "23/12/2026 08:49 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -238,10 +238,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 357.69,
-      "venta": 536.53,
-      "diferencial": 178.84,
-      "ultimaActualizacion": "22/12/2026 09:07 p.m."
+      "compra": 359.2,
+      "venta": 538.8,
+      "diferencial": 179.6,
+      "ultimaActualizacion": "23/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -1653,6 +1653,11 @@
       "fecha": "2026-12-23",
       "compra": 442.41,
       "venta": 447.11
+    },
+    {
+      "fecha": "2026-12-24",
+      "compra": 445.01,
+      "venta": 449
     }
   ]
 }
