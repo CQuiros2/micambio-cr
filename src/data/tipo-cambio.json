@@ -1,6 +1,6 @@
 {
-  "ultimaActualizacion": "2026-12-25T03:20:03.631Z",
-  "ventanillaActualizada": "2026-12-25T03:20:02.523Z",
+  "ultimaActualizacion": "2026-12-25T19:07:34.185Z",
+  "ventanillaActualizada": "2026-12-25T19:07:34.185Z",
   "oficialActualizado": "2026-12-25T03:20:03.631Z",
   "entidades": [
     {
@@ -73,7 +73,7 @@
       "compra": 441,
       "venta": 456,
       "diferencial": 15,
-      "ultimaActualizacion": "24/12/2026 01:23 p.m."
+      "ultimaActualizacion": "25/12/2026 12:10 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -89,7 +89,7 @@
       "compra": 438,
       "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 08:59 a.m."
+      "ultimaActualizacion": "25/12/2026 08:25 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -249,7 +249,7 @@
       "compra": 443,
       "venta": 460,
       "diferencial": 17,
-      "ultimaActualizacion": "24/12/2026 01:29 a.m."
+      "ultimaActualizacion": "25/12/2026 12:38 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
