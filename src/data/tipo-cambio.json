@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-24T23:35:42.287Z",
-  "ventanillaActualizada": "2026-12-24T23:35:42.287Z",
-  "oficialActualizado": "2026-12-24T03:43:42.649Z",
+  "ultimaActualizacion": "2026-12-25T03:20:03.631Z",
+  "ventanillaActualizada": "2026-12-25T03:20:02.523Z",
+  "oficialActualizado": "2026-12-25T03:20:03.631Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -110,10 +110,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera Cafsa S.A.",
-      "compra": 437,
-      "venta": 455,
+      "compra": 438,
+      "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "23/12/2026 08:49 p.m."
+      "ultimaActualizacion": "24/12/2026 09:19 p.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -238,10 +238,10 @@
     {
       "tipoEntidad": "Casas de Cambio",
       "nombre": "Casa de Cambio Global Exchange",
-      "compra": 359.2,
-      "venta": 538.8,
-      "diferencial": 179.6,
-      "ultimaActualizacion": "23/12/2026 09:07 p.m."
+      "compra": 361.45,
+      "venta": 542.17,
+      "diferencial": 180.72,
+      "ultimaActualizacion": "24/12/2026 09:07 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -1658,6 +1658,11 @@
       "fecha": "2026-12-24",
       "compra": 445.01,
       "venta": 449
+    },
+    {
+      "fecha": "2026-12-25",
+      "compra": 444.6,
+      "venta": 451.81
     }
   ]
 }
