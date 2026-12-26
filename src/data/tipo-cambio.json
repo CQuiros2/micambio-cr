@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-25T23:24:19.830Z",
-  "ventanillaActualizada": "2026-12-25T23:24:19.830Z",
-  "oficialActualizado": "2026-12-25T03:20:03.631Z",
+  "ultimaActualizacion": "2026-12-26T03:12:21.220Z",
+  "ventanillaActualizada": "2026-12-26T03:12:20.409Z",
+  "oficialActualizado": "2026-12-26T03:12:21.220Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -1661,6 +1661,11 @@
     },
     {
       "fecha": "2026-12-25",
+      "compra": 444.6,
+      "venta": 451.81
+    },
+    {
+      "fecha": "2026-12-26",
       "compra": 444.6,
       "venta": 451.81
     }
