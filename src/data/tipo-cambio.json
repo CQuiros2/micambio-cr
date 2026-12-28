@@ -1,31 +1,31 @@
 {
-  "ultimaActualizacion": "2026-12-26T03:12:21.220Z",
-  "ventanillaActualizada": "2026-12-26T03:12:20.409Z",
-  "oficialActualizado": "2026-12-26T03:12:21.220Z",
+  "ultimaActualizacion": "2026-12-28T23:07:15.498Z",
+  "ventanillaActualizada": "2026-12-28T23:07:14.542Z",
+  "oficialActualizado": "2026-12-28T23:07:15.498Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco de Costa Rica",
-      "compra": 441,
-      "venta": 455,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "23/12/2026 01:08 p.m."
+      "ultimaActualizacion": "28/12/2026 11:53 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco Nacional de Costa Rica",
-      "compra": 440,
-      "venta": 454,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "24/12/2026 08:31 a.m."
+      "ultimaActualizacion": "28/12/2026 11:25 a.m."
     },
     {
       "tipoEntidad": "Bancos públicos",
       "nombre": "Banco Popular y de Desarrollo Comunal",
-      "compra": 441,
-      "venta": 455,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "23/12/2026 02:57 p.m."
+      "ultimaActualizacion": "28/12/2026 01:17 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -33,15 +33,15 @@
       "compra": 442,
       "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "24/12/2026 12:51 p.m."
+      "ultimaActualizacion": "28/12/2026 08:34 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco BCT S.A.",
-      "compra": 440,
-      "venta": 458,
+      "compra": 439,
+      "venta": 457,
       "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 12:48 p.m."
+      "ultimaActualizacion": "28/12/2026 01:20 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -73,7 +73,7 @@
       "compra": 441,
       "venta": 456,
       "diferencial": 15,
-      "ultimaActualizacion": "25/12/2026 12:10 a.m."
+      "ultimaActualizacion": "26/12/2026 04:26 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -89,7 +89,7 @@
       "compra": 438,
       "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "25/12/2026 08:25 a.m."
+      "ultimaActualizacion": "28/12/2026 08:55 a.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -102,10 +102,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "DAVIBANK de Costa Rica S.A.",
-      "compra": 437,
-      "venta": 455,
+      "compra": 438,
+      "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 10:40 a.m."
+      "ultimaActualizacion": "28/12/2026 11:03 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -118,10 +118,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera Comeca S.A.",
-      "compra": 436,
-      "venta": 456,
+      "compra": 438,
+      "venta": 458,
       "diferencial": 20,
-      "ultimaActualizacion": "23/12/2026 08:58 a.m."
+      "ultimaActualizacion": "26/12/2026 11:45 a.m."
     },
     {
       "tipoEntidad": "Financieras",
@@ -134,10 +134,10 @@
     {
       "tipoEntidad": "Mutuales de Vivienda",
       "nombre": "Grupo Mutual Alajuela - La Vivienda de Ahorro y Préstamo",
-      "compra": 440,
-      "venta": 455,
+      "compra": 442,
+      "venta": 457,
       "diferencial": 15,
-      "ultimaActualizacion": "23/12/2026 03:44 p.m."
+      "ultimaActualizacion": "28/12/2026 01:08 p.m."
     },
     {
       "tipoEntidad": "Mutuales de Vivienda",
@@ -150,26 +150,26 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coope-ANDE N°1 R.L.",
-      "compra": 440,
-      "venta": 454.5,
+      "compra": 442,
+      "venta": 456.5,
       "diferencial": 14.5,
-      "ultimaActualizacion": "23/12/2026 03:13 p.m."
+      "ultimaActualizacion": "28/12/2026 02:49 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopecaja R.L.",
-      "compra": 441,
-      "venta": 455,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "23/12/2026 03:36 p.m."
+      "ultimaActualizacion": "28/12/2026 03:30 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopemep R.L.",
-      "compra": 440,
-      "venta": 454,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "23/12/2026 04:49 p.m."
+      "ultimaActualizacion": "28/12/2026 04:29 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -177,39 +177,39 @@
       "compra": 441,
       "venta": 454,
       "diferencial": 13,
-      "ultimaActualizacion": "24/12/2026 02:35 p.m."
+      "ultimaActualizacion": "28/12/2026 12:29 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa Coopealianza R.L.",
-      "compra": 440,
-      "venta": 456,
+      "compra": 442,
+      "venta": 458,
       "diferencial": 16,
-      "ultimaActualizacion": "23/12/2026 05:09 p.m."
+      "ultimaActualizacion": "28/12/2026 01:34 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa CREDECOOP R.L.",
-      "compra": 433,
-      "venta": 451,
+      "compra": 438,
+      "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "16/12/2026 08:07 a.m."
+      "ultimaActualizacion": "28/12/2026 08:45 a.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa Nacional de Educadores R.L. (COOPENAE)",
-      "compra": 442,
-      "venta": 455,
+      "compra": 443,
+      "venta": 456,
       "diferencial": 13,
-      "ultimaActualizacion": "24/12/2026 11:16 a.m."
+      "ultimaActualizacion": "28/12/2026 04:19 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Cooperativa San Marcos R.L.",
-      "compra": 440,
-      "venta": 453,
+      "compra": 442,
+      "venta": 455,
       "diferencial": 13,
-      "ultimaActualizacion": "23/12/2026 09:36 a.m."
+      "ultimaActualizacion": "28/12/2026 01:03 p.m."
     },
     {
       "tipoEntidad": "Casas de Cambio",
@@ -249,23 +249,23 @@
       "compra": 443,
       "venta": 460,
       "diferencial": 17,
-      "ultimaActualizacion": "25/12/2026 12:38 a.m."
+      "ultimaActualizacion": "28/12/2026 12:25 a.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 440,
-      "venta": 458,
+      "compra": 439,
+      "venta": 457,
       "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 12:55 p.m."
+      "ultimaActualizacion": "28/12/2026 01:29 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 440,
-      "venta": 454,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "24/12/2026 08:10 a.m."
+      "ultimaActualizacion": "28/12/2026 02:30 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -286,18 +286,18 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "Popular Valores, Puesto de Bolsa",
-      "compra": 441,
-      "venta": 455,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "24/12/2026 08:26 a.m."
+      "ultimaActualizacion": "28/12/2026 01:43 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "PRIVAL Securities Puesto de Bolsa S.A",
-      "compra": 439,
-      "venta": 453,
+      "compra": 442,
+      "venta": 456,
       "diferencial": 14,
-      "ultimaActualizacion": "24/12/2026 09:00 a.m."
+      "ultimaActualizacion": "28/12/2026 04:09 p.m."
     }
   ],
   "mejorCompra": {
@@ -305,7 +305,7 @@
     "valor": 443.78
   },
   "mejorVenta": {
-    "nombre": "Cooperativa CREDECOOP R.L.",
+    "nombre": "PB Inversiones SAMA",
     "valor": 451
   },
   "historico": [
@@ -1666,6 +1666,16 @@
     },
     {
       "fecha": "2026-12-26",
+      "compra": 444.6,
+      "venta": 451.81
+    },
+    {
+      "fecha": "2026-12-27",
+      "compra": 444.6,
+      "venta": 451.81
+    },
+    {
+      "fecha": "2026-12-28",
       "compra": 444.6,
       "venta": 451.81
     }
