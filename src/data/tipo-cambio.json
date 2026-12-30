@@ -1,7 +1,7 @@
 {
-  "ultimaActualizacion": "2026-12-29T20:33:19.743Z",
-  "ventanillaActualizada": "2026-12-29T20:33:19.743Z",
-  "oficialActualizado": "2026-12-29T04:37:01.059Z",
+  "ultimaActualizacion": "2026-12-30T01:31:47.939Z",
+  "ventanillaActualizada": "2026-12-30T01:31:46.997Z",
+  "oficialActualizado": "2026-12-30T01:31:47.939Z",
   "entidades": [
     {
       "tipoEntidad": "Bancos públicos",
@@ -38,10 +38,10 @@
     {
       "tipoEntidad": "Bancos privados",
       "nombre": "Banco BCT S.A.",
-      "compra": 439,
-      "venta": 457,
+      "compra": 440,
+      "venta": 458,
       "diferencial": 18,
-      "ultimaActualizacion": "28/12/2026 01:20 p.m."
+      "ultimaActualizacion": "29/12/2026 03:02 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -65,7 +65,7 @@
       "compra": 438,
       "venta": 456,
       "diferencial": 18,
-      "ultimaActualizacion": "24/12/2026 02:23 p.m."
+      "ultimaActualizacion": "29/12/2026 02:37 p.m."
     },
     {
       "tipoEntidad": "Bancos privados",
@@ -126,10 +126,10 @@
     {
       "tipoEntidad": "Financieras",
       "nombre": "Financiera MultiMoney S.A.",
-      "compra": 442,
-      "venta": 452,
+      "compra": 443,
+      "venta": 453,
       "diferencial": 10,
-      "ultimaActualizacion": "23/12/2026 04:42 p.m."
+      "ultimaActualizacion": "29/12/2026 05:22 p.m."
     },
     {
       "tipoEntidad": "Mutuales de Vivienda",
@@ -166,10 +166,10 @@
     {
       "tipoEntidad": "Cooperativas",
       "nombre": "Coopemep R.L.",
-      "compra": 442,
-      "venta": 456,
+      "compra": 441,
+      "venta": 455,
       "diferencial": 14,
-      "ultimaActualizacion": "28/12/2026 04:29 p.m."
+      "ultimaActualizacion": "29/12/2026 04:57 p.m."
     },
     {
       "tipoEntidad": "Cooperativas",
@@ -254,18 +254,18 @@
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BCT Valores, Puesto De Bolsa, S.A.",
-      "compra": 439,
-      "venta": 457,
+      "compra": 440,
+      "venta": 458,
       "diferencial": 18,
-      "ultimaActualizacion": "28/12/2026 01:29 p.m."
+      "ultimaActualizacion": "29/12/2026 03:09 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
       "nombre": "BN Valores S.A., Puesto de Bolsa",
-      "compra": 442,
-      "venta": 456,
+      "compra": 441,
+      "venta": 455,
       "diferencial": 14,
-      "ultimaActualizacion": "29/12/2026 08:06 a.m."
+      "ultimaActualizacion": "29/12/2026 04:12 p.m."
     },
     {
       "tipoEntidad": "Puestos de Bolsa",
@@ -1683,6 +1683,11 @@
       "fecha": "2026-12-29",
       "compra": 445.49,
       "venta": 451.42
+    },
+    {
+      "fecha": "2026-12-30",
+      "compra": 446.27,
+      "venta": 451.37
     }
   ]
 }
